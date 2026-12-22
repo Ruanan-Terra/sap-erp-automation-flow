@@ -74,8 +74,8 @@ Any developer or recruiter can test the full processing flow completely autonomo
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/erp-manufacturing-hours-automation.git
-cd erp-manufacturing-hours-automation
+git clone https://github.com/Ruanan-Terra/sap-erp-automation-flow.git
+cd sap-erp-automation-flow
 ```
 
 ### 2. Set Up a Virtual Environment (Recommended)
